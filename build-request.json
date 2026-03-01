@@ -1,0 +1,60 @@
+{
+  "kind": "build_request",
+  "title": "Fix brand name spelling from 'atheaestheticstore' to 'Attheaestheticstore'",
+  "projectName": "Attheaestheticstore",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "text": "Update all instances of the brand name 'atheaestheticstore' to 'Attheaestheticstore' (with correct capitalization) across all frontend components, including: the Hero section h1 heading (XPath: /html[1]/body[1]/div[1]/main[1]/section[1]/div[4]/h1[1]), the Header logo/brand text, the Profile section account name, the Footer brand name, the HTML page title in index.html, and any hardcoded string references in the codebase.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "Attheaestheticstore not atheaestheticstore"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The hero section h1 heading displays 'Attheaestheticstore' (not 'atheaestheticstore')",
+        "The header logo/brand text displays 'Attheaestheticstore'",
+        "The profile section account name displays 'Attheaestheticstore'",
+        "The footer brand name displays 'Attheaestheticstore'",
+        "The HTML page title in index.html reads 'Attheaestheticstore'",
+        "No visible instance of 'atheaestheticstore' remains anywhere on the site"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Update the Pinterest profile URL in the Profile section and any other links from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' to match the corrected brand name.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "Attheaestheticstore not atheaestheticstore"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Pinterest profile link in the Profile section points to 'https://www.pinterest.com/attheaestheticstore'",
+        "The Pinterest link in the Footer points to 'https://www.pinterest.com/attheaestheticstore'",
+        "No links referencing the old spelling 'atheaestheticstore' remain"
+      ]
+    }
+  ],
+  "constraints": [
+    "Only change the brand name spelling — do not alter any visual styling, layout, or other content",
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Changing any backend data or Motoko actor logic",
+    "Redesigning any visual elements",
+    "Adding new features or sections"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

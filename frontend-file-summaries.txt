@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system using deep ink blacks, warm cream neutrals, and rose/blush accents; imports Cormorant Garamond (display) and Inter (body) from Google Fonts.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (display/body), rose/ink/cream color tokens, sharp border radii, and card/rose shadow utilities.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for affiliate products (CRUD) and admin/user profile operations, with proper cache invalidation.",
+  "frontend/src/App.tsx": "Root app with TanStack Router setup, Layout component (Header + Outlet + Footer), and routes for Home (/) and Admin (/admin).",
+  "frontend/src/components/Header.tsx": "Sticky navigation header with corrected brand name \"Attheaestheticstore\" and updated Pinterest URL to attheaestheticstore.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section with corrected brand name \"Attheaestheticstore\" in the h1 heading and updated Pinterest link URL.",
+  "frontend/src/components/Profile.tsx": "Profile section with corrected account name \"Attheaestheticstore\" and all Pinterest links updated to pinterest.com/attheaestheticstore.",
+  "frontend/src/components/ProductCard.tsx": "Pinterest-style product card with image, name, description, price badge, and affiliate Shop Now link opening in a new tab.",
+  "frontend/src/components/ProductsGrid.tsx": "Responsive product grid with updated Pinterest empty-state link pointing to attheaestheticstore.",
+  "frontend/src/components/ProductForm.tsx": "Controlled form for creating/editing affiliate products with validation for required fields (name, affiliate link).",
+  "frontend/src/components/AdminProductCard.tsx": "Admin version of product card with inline edit form toggle and delete confirmation dialog using AlertDialog.",
+  "frontend/src/components/AccessDeniedScreen.tsx": "Centered access denied screen shown to unauthenticated or non-admin users, with a return-home button.",
+  "frontend/src/components/Footer.tsx": "Dark footer with corrected brand name \"Attheaestheticstore\", updated Pinterest handle and link, and corrected copyright text.",
+  "frontend/src/pages/Home.tsx": "Homepage composing Hero, Profile, and ProductsGrid sections in order.",
+  "frontend/src/pages/Admin.tsx": "Admin panel page with admin role guard, collapsible add-product form, and grid of AdminProductCard components for managing all products.",
+  "frontend/index.html": "HTML entry point with corrected page title \"Attheaestheticstore\"."
+}

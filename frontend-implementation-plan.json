@@ -1,0 +1,77 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix brand name spelling from 'atheaestheticstore' to 'Attheaestheticstore'",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Update all instances of the brand name 'atheaestheticstore' to 'Attheaestheticstore' with correct capitalization across all frontend components",
+      "acceptanceCriteria": [
+        "The hero section h1 heading displays 'Attheaestheticstore' (not 'atheaestheticstore')",
+        "The header logo/brand text displays 'Attheaestheticstore'",
+        "The profile section account name displays 'Attheaestheticstore'",
+        "The footer brand name displays 'Attheaestheticstore'",
+        "The HTML page title in index.html reads 'Attheaestheticstore'",
+        "No visible instance of 'atheaestheticstore' remains anywhere on the site"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the page title from 'atheaestheticstore' to 'Attheaestheticstore' in the <title> tag"
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Update the h1 heading text from 'atheaestheticstore' to 'Attheaestheticstore' in the hero section"
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Update the brand logo/text from 'atheaestheticstore' to 'Attheaestheticstore' in the header component"
+        },
+        {
+          "path": "frontend/src/components/Profile.tsx",
+          "operation": "modify",
+          "description": "Update the account name from 'atheaestheticstore' to 'Attheaestheticstore' in the profile section"
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update the brand name from 'atheaestheticstore' to 'Attheaestheticstore' in the footer component"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Update the Pinterest profile URL from 'atheaestheticstore' to 'attheaestheticstore' in all frontend components",
+      "acceptanceCriteria": [
+        "The Pinterest profile link in the Profile section points to 'https://www.pinterest.com/attheaestheticstore'",
+        "The Pinterest link in the Footer points to 'https://www.pinterest.com/attheaestheticstore'",
+        "No links referencing the old spelling 'atheaestheticstore' remain"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Profile.tsx",
+          "operation": "modify",
+          "description": "Update the Pinterest profile URL from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' in the profile section links"
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update the Pinterest profile URL from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' in the footer links"
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Update the Pinterest profile URL from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' in any hero section Pinterest buttons or links"
+        },
+        {
+          "path": "frontend/src/components/ProductsGrid.tsx",
+          "operation": "modify",
+          "description": "Update the Pinterest profile URL from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' in the empty state Pinterest CTA fallback link"
+        }
+      ]
+    }
+  ]
+}

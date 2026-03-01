@@ -1,0 +1,52 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-all-instances-of-the-brand-name-atheaestheticstore-to-attheaestheticstore-with-correct-capitalization-across-all-frontend-components-including-the-hero-section-h1-heading-xpath-html-1-body-1-div-1-main-1-section-1-div-4-h1-1-the-header-logo-brand-text-the-profile-section-account-name-the-footer-brand-name-the-html-page-title-in-index-html-and-any-hardcoded-string-references-in-the-codebase",
+      "featureTitle": "Update all instances of the brand name 'atheaestheticstore' to 'Attheaestheticstore' (with correct capitalization) across all frontend components, including: the Hero section h1 heading (XPath: /html[1]/body[1]/div[1]/main[1]/section[1]/div[4]/h1[1]), the Header logo/brand text, the Profile section account name, the Footer brand name, the HTML page title in index.html, and any hardcoded string references in the codebase.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Profile.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-pinterest-profile-url-in-the-profile-section-and-any-other-links-from-https-www-pinterest-com-atheaestheticstore-to-https-www-pinterest-com-attheaestheticstore-to-match-the-corrected-brand-name",
+      "featureTitle": "Update the Pinterest profile URL in the Profile section and any other links from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' to match the corrected brand name.",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/ProductsGrid.tsx",
+        "frontend/src/components/Profile.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

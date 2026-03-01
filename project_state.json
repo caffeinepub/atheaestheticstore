@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "A Pinterest affiliate marketing website for the account 'attheaestheticstore'. The site should be easy to use and edit, with an aesthetic but bold visual style.",
+  "architectural_notes": [
+    "Site is for Pinterest affiliate marketing — links and visuals should integrate well with Pinterest aesthetic",
+    "Brand name correction: 'attheaestheticstore' (not 'atheaestheticstore') — update all branding, page titles, and links"
+  ],
+  "known_issues": [],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-design-and-implement-a-bold-yet-aesthetic-visual-theme-deep-blacks-and-warm-neutrals-with-rose-blush-accent-colors-elegant-serif-meets-sans-typography-clean-grid-layouts-and-subtle-decorative-elements-apply-this-theme-consistently-across-all-pages-and-components",
+      "title": "Design and implement a bold yet aesthetic visual theme: deep blacks and warm neutrals with rose/blush accent colors, elegant serif-meets-sans typography, clean grid layouts, and subtle decorative elements. Apply this theme consistently across all pages and components.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-homepage-hero-section-prominently-featuring-the-brand-name-atheaestheticstore-with-a-bold-headline-a-short-tagline-about-aesthetic-lifestyle-and-curated-finds-and-a-call-to-action-button-linking-to-the-affiliate-products-section",
+      "title": "Create a homepage hero section prominently featuring the brand name 'atheaestheticstore' with a bold headline, a short tagline about aesthetic lifestyle and curated finds, and a call-to-action button linking to the affiliate products section.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-profile-section-on-the-homepage-showcasing-the-pinterest-account-atheaestheticstore-including-a-profile-avatar-placeholder-account-name-a-short-editable-bio-and-a-direct-link-button-to-the-pinterest-profile-https-www-pinterest-com-atheaestheticstore",
+      "title": "Build a Profile section on the homepage showcasing the Pinterest account 'atheaestheticstore', including a profile avatar placeholder, account name, a short editable bio, and a direct link button to the Pinterest profile (https://www.pinterest.com/atheaestheticstore).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-affiliate-products-section-displaying-a-grid-of-affiliate-link-cards-each-card-should-include-a-product-image-placeholder-product-name-short-description-price-or-label-and-a-styled-shop-now-button-with-an-affiliate-url-store-all-product-link-data-in-the-motoko-backend-so-it-can-be-created-updated-and-deleted-through-an-admin-interface",
+      "title": "Implement an Affiliate Products section displaying a grid of affiliate link cards. Each card should include: a product image placeholder, product name, short description, price or label, and a styled 'Shop Now' button with an affiliate URL. Store all product/link data in the Motoko backend so it can be created, updated, and deleted through an admin interface.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-simple-admin-panel-accessible-via-a-protected-route-or-toggle-that-allows-the-site-owner-to-add-new-affiliate-products-image-url-product-name-description-affiliate-link-edit-existing-ones-and-delete-them-without-needing-to-touch-any-code",
+      "title": "Build a simple Admin Panel (accessible via a protected route or toggle) that allows the site owner to add new affiliate products (image URL, product name, description, affiliate link), edit existing ones, and delete them — without needing to touch any code.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-with-the-brand-name-atheaestheticstore-social-pinterest-icon-link-and-a-short-copyright-line-style-it-to-match-the-overall-bold-aesthetic-theme",
+      "title": "Add a Footer with the brand name 'atheaestheticstore', social/Pinterest icon link, and a short copyright line. Style it to match the overall bold aesthetic theme.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-instances-of-the-brand-name-atheaestheticstore-to-attheaestheticstore-with-correct-capitalization-across-all-frontend-components-including-the-hero-section-h1-heading-xpath-html-1-body-1-div-1-main-1-section-1-div-4-h1-1-the-header-logo-brand-text-the-profile-section-account-name-the-footer-brand-name-the-html-page-title-in-index-html-and-any-hardcoded-string-references-in-the-codebase",
+      "title": "Update all instances of the brand name 'atheaestheticstore' to 'Attheaestheticstore' (with correct capitalization) across all frontend components, including: the Hero section h1 heading (XPath: /html[1]/body[1]/div[1]/main[1]/section[1]/div[4]/h1[1]), the Header logo/brand text, the Profile section account name, the Footer brand name, the HTML page title in index.html, and any hardcoded string references in the codebase.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-pinterest-profile-url-in-the-profile-section-and-any-other-links-from-https-www-pinterest-com-atheaestheticstore-to-https-www-pinterest-com-attheaestheticstore-to-match-the-corrected-brand-name",
+      "title": "Update the Pinterest profile URL in the Profile section and any other links from 'https://www.pinterest.com/atheaestheticstore' to 'https://www.pinterest.com/attheaestheticstore' to match the corrected brand name.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Aesthetic but bold homepage design matching Pinterest brand",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Profile section showcasing atheaestheticstore Pinterest account",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Affiliate product/link display section for Pinterest marketing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Easy-to-edit content management (simple editable sections or CMS-friendly structure)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "atheaestheticstore",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
